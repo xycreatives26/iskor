@@ -138,7 +138,7 @@ The combined layouts were A (chosen), B ("o" drawn as a bubble) and C (grid as a
 ## 4. Getting started
 
 1. Save `Iskor.html` in a folder you'll keep, for example `Documents/Iskor/`, and double-click it to open it in Chrome or Edge.
-2. **Optional:** on Home, click **Load sample data** to see a class, a 10-item organic chemistry quiz and 14 scored students.
+2. **Optional:** on Home, click **Load sample data** to see a section (**10-Rizal**), a 10-item organic chemistry quiz and 14 scored students.
 3. **Add students:** Students → **Import** (a CSV with Name, ID and Class), or add them by hand.
 4. **Make a quiz:** Home → **Quiz Builder**, then paste a test or open a CSV/TXT file.
 5. **Print:** use **Print Quiz (scannable)** for whole quizzes, or **Print Sheets** for bubble answer sheets.
@@ -267,7 +267,7 @@ Choose a class, the value (Percent, Points or Grade band) and the assignments.
 ### Help
 - How Iskor works, step by step.
 - A **labelled diagram of a sheet** showing the corner bullseyes, the two Iskor code rows, the student ID grid and the answers.
-- **Sample files to try:** one-click downloads of the six example files (two rosters, three quizzes in CSV, text and TSV formats, a standards list).
+- **Sample files to try:** one-click downloads of the seven example files (two rosters, four quizzes in CSV, text and TSV formats including the 28-item long quiz, a standards list).
 - The Iskor code explained, and pencil tips.
 
 ---
@@ -532,8 +532,8 @@ responses  [{ id, assignmentId, versionId, studentId|null, rawId, answers[[...]]
 
 | File | What it tests |
 |---|---|
-| `1 - Students roster two classes.csv` | 30 students, a header row, creates 2 classes. Re-importing updates and doesn't duplicate |
-| `2 - Students one class no header.csv` | 5 students, no header, 5-digit IDs (leading-zero matching) |
+| `1 - Students roster two classes.csv` | 30 students, a header row, creates 2 sections (**9-Bonifacio**, **9-Mabini**). Re-importing updates and doesn't duplicate |
+| `2 - Students one class no header.csv` | 5 students in **8-Luna**, no header, 5-digit IDs (leading-zero matching) |
 | `3 - Quiz Org Chem CSV.csv` | 15 questions: MC, T/F, select-all, 2-point items, 4 standards |
 | `4 - Quiz Biostat plain text.txt` | 10 questions in plain-text format, `*`-marked multi-select |
 | `5 - Quiz Bonding TSV no header.tsv` | 5 questions as copied from a spreadsheet |

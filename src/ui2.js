@@ -145,7 +145,7 @@ function vClasses(v) {
     : '<div class="empty">No classes yet. Create one, or import a roster CSV (Name, ID, Class).</div>'}</div></div>`;
 }
 ACT.cNew = () => {
-  modal(`${dlgHead('New class')}<div class="db"><label class="field"><span>Class name</span><input id="cName" placeholder="e.g. DORGCHEC Section A"></label></div><div class="df"><button class="btn" id="cOk">Create</button></div>`);
+  modal(`${dlgHead('New class')}<div class="db"><label class="field"><span>Class name</span><input id="cName" placeholder="e.g. 10-Rizal or 9-Bonifacio"></label></div><div class="df"><button class="btn" id="cOk">Create</button></div>`);
   $('#cOk').onclick = () => { const n = $('#cName').value.trim(); if (!n) return; const c = { id: uid(), name: n }; DB.classes.push(c); save(); closeModal(); go('#/class/' + c.id); };
 };
 ACT.cDl = () => { const rows = [['Class', 'Student', 'ID']]; DB.classes.forEach(c => studentsInClass(c.id).forEach(s => rows.push([c.name, s.name, s.sid]))); download('rosters.csv', toCSV(rows), 'text/csv'); };
@@ -229,7 +229,7 @@ function studentDialog(s, done, preset = {}) {
 }
 function importDialog(cid) {
   modal(`${dlgHead('Import students')}<div class="db"><p class="small muted" style="margin-top:0">Paste rows or choose a CSV file. Columns: <b>Name</b>, <b>ID</b>, and optionally <b>Class</b>. A header row is optional. Existing IDs are updated, not duplicated.</p>
-    <textarea id="imT" class="inp" style="width:100%;height:180px;font-family:ui-monospace,monospace" placeholder="Dela Cruz, Juan,1053338,GEBIOSTA OD241&#10;Santos, Maria,1054730,GEBIOSTA OD241"></textarea>
+    <textarea id="imT" class="inp" style="width:100%;height:180px;font-family:ui-monospace,monospace" placeholder="Dela Cruz, Juan,1053338,9-Bonifacio&#10;Santos, Maria,1054730,9-Bonifacio"></textarea>
     <div class="ctrl"><label class="btn ghost sm">${ic('up', 15)}Choose CSV file<input type="file" id="imF" accept=".csv,.txt,.tsv" hidden></label>
     ${cid ? `<span class="small muted">Students will be added to <b>${esc(CLS(cid).name)}</b></span>` : ''}</div><div id="imP" class="small"></div></div>
     <div class="df"><button class="btn ghost" data-act="close">Cancel</button><button class="btn" id="imOk">Import</button></div>`, 'mid');
@@ -319,7 +319,7 @@ ANSWER: A`;
 ACT.sample = () => {
   if (DB.assignments.some(a => a.name === 'Org Chem Quiz 1 (sample)')) { toast('Sample data is already loaded'); return; }
   const names = ['Abejo, Margareth', 'Adang-as, Karl', 'Agacer, Dinnese', 'Bautista, Paolo', 'Cruz, Andrea', 'Dela Peña, Crystal', 'Garcia, Miguel', 'Lim, Jasmine', 'Mendoza, Rafael', 'Ramos, Julianna', 'Reyes, Carlo', 'Santos, Bea', 'Tan, Kevin', 'Villanueva, Ella'];
-  const c = { id: uid(), name: 'DORGCHEC Section A' }; DB.classes.push(c);
+  const c = { id: uid(), name: '10-Rizal' }; DB.classes.push(c);
   names.forEach((n, i) => DB.students.push({ id: uid(), name: n, sid: String(1052000 + i * 37), classIds: [c.id] }));
   ['OC-NOM', 'OC-FG', 'OC-CHG'].forEach((code, i) => { if (!DB.standards.some(x => x.code === code)) DB.standards.push({ id: uid(), code, desc: ['IUPAC nomenclature of alkanes', 'Functional groups', 'Formal charge'][i] }); });
   DB.labels.push({ id: uid(), name: 'Org Chem', color: '#0f8b82' });
