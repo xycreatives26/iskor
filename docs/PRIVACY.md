@@ -21,6 +21,8 @@ Iskor stores this information only on your device:
 
 Iskor makes no network connections. It uses no servers, analytics, advertising or cloud sync.
 
+**Web app and Android app:** these versions download the app itself from GitHub Pages (github.io) on first use and check there for updates. Only the app's own files travel over that connection; your classes, students, quizzes and scores never do. GitHub may keep standard server logs (such as IP addresses) under its own privacy statement.
+
 ## 3. Camera
 The camera is used only on the Scan screen, after you allow it. Frames are analysed on your device to read answer sheets and are discarded immediately. Iskor saves only the cropped image of a sheet it has read successfully, for your review. You can turn this off in Settings → Scanning.
 

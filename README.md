@@ -15,6 +15,9 @@ Everything runs on the teacher's own computer. There is no account and no intern
 
 <p align="center"><img src="docs/screenshots/home.png" width="720" alt="Iskor home screen"></p>
 
+## Use it in your browser
+Open **https://xycreatives26.github.io/iskor/** in Chrome or Edge. Click the **Install** icon in the address bar (or *Add to Home screen* on a phone) to keep it as an app. After the first visit it works offline.
+
 ## Download
 Go to **[Releases](https://github.com/xycreatives26/iskor/releases/latest)** and download the file for your computer:
 
