@@ -63,7 +63,7 @@ The app opens, and the Quiz Builder, classes, students, the answer keys, scannin
 
 ## Play Store checklist
 - [ ] Google Play Console developer account (one-time US$25)
-- [ ] App id `app.iskor.mobile` (cannot be changed after publishing)
+- [ ] App id `com.xycreatives.iskor` (cannot be changed after publishing)
 - [ ] Release signing key (keep it safe and backed up) and an `.aab` bundle (`./gradlew bundleRelease`)
 - [ ] Privacy-policy URL: turn on GitHub Pages for `docs/`, then use `…/PRIVACY`
 - [ ] Data safety form: *No data collected or shared*

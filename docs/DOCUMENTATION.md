@@ -713,7 +713,7 @@ iskor/
 - The project is set up for the GitHub account `xycreatives26` (repository `iskor`).
 
 ### Play Store (phase 2)
-`android/` holds a **Capacitor** setup (app id `app.iskor.mobile`, camera permission). The *Android (experimental)* workflow builds a test APK. Before a Play Store release:
+`android/` holds a **Capacitor** setup (app id `com.xycreatives.iskor`, camera permission). The *Android (experimental)* workflow builds a test APK. Before a Play Store release:
 1. **Printing:** Android WebView has no `window.print()`. It needs a print plugin, or PDFs that are saved and shared.
 2. **Saving files** (backups, CSV, PDFs): blob downloads don't work in a WebView. They need the Filesystem and Share plugins.
 3. **Phone layout:** the sidebar and tables need a small-screen design.
