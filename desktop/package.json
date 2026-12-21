@@ -1,0 +1,146 @@
+{
+  "name": "iskor",
+  "productName": "Iskor",
+  "version": "1.0.0",
+  "description": "Iskor - print, scan, grade. Offline quiz printing and webcam grading for Filipino teachers. Developed by JCP Villanueva.",
+  "author": {
+    "name": "Joselito Christian Paulus Villanueva",
+    "email": "jcpvillanueva@users.noreply.github.com"
+  },
+  "license": "UNLICENSED",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win --x64",
+    "dist:mac": "electron-builder --mac",
+    "dist:linux": "electron-builder --linux --x64",
+    "build:app": "cd .. && python build.py"
+  },
+  "build": {
+    "appId": "app.iskor.desktop",
+    "productName": "Iskor",
+    "copyright": "Copyright © 2026 Joselito Christian Paulus Villanueva",
+    "files": [
+      "main.js",
+      "app/**",
+      "build/icon.png"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "Iskor-${version}-win-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "shortcutName": "Iskor",
+      "uninstallDisplayName": "Iskor",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "installerHeaderIcon": "build/icon.ico",
+      "license": "build/license.txt",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false,
+      "artifactName": "Iskor-Setup-${version}.${ext}",
+      "installerSidebar": "build/installerSidebar.bmp",
+      "uninstallerSidebar": "build/uninstallerSidebar.bmp"
+    },
+    "portable": {
+      "artifactName": "Iskor-Portable-${version}.${ext}"
+    },
+    "mac": {
+      "icon": "build/icon.icns",
+      "category": "public.app-category.education",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        }
+      ],
+      "hardenedRuntime": false,
+      "gatekeeperAssess": false,
+      "extendInfo": {
+        "NSCameraUsageDescription": "Iskor uses the camera to scan and grade answer sheets."
+      },
+      "identity": null,
+      "artifactName": "Iskor-${version}-mac-${arch}.${ext}"
+    },
+    "dmg": {
+      "title": "Iskor ${version}",
+      "artifactName": "Iskor-${version}-mac-${arch}.${ext}"
+    },
+    "linux": {
+      "icon": "build/icon.png",
+      "category": "Education",
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "maintainer": "JCP Villanueva",
+      "synopsis": "Print, scan, grade, offline",
+      "artifactName": "Iskor-${version}-linux-${arch}.${ext}",
+      "executableName": "iskor",
+      "desktop": {
+        "entry": {
+          "Name": "Iskor",
+          "GenericName": "Quiz Scanner & Grader",
+          "Comment": "Print, scan and grade quizzes offline",
+          "Keywords": "quiz;grade;scan;bubble;teacher;OMR;",
+          "StartupWMClass": "Iskor"
+        }
+      }
+    },
+    "afterPack": "build/adhoc-sign.js",
+    "deb": {
+      "packageName": "iskor",
+      "priority": "optional"
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "xycreatives26",
+        "repo": "iskor"
+      }
+    ]
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "homepage": "https://github.com/xycreatives26/iskor",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xycreatives26/iskor.git"
+  }
+}

@@ -1,0 +1,77 @@
+1. Which measure of central tendency is most affected by outliers?
+A. Mean
+B. Median
+C. Mode
+D. Midrange is never affected
+ANSWER: A
+STANDARD: BS-DESC
+
+2. The standard deviation of a data set is 4. What is the variance?
+A. 2
+B. 8
+C. 16
+D. 64
+ANSWER: C
+STANDARD: BS-DESC
+
+3. A p-value of 0.03 at alpha = 0.05 means you should:
+A. Fail to reject the null hypothesis
+B. Reject the null hypothesis
+C. Accept the alternative with certainty
+D. Increase the sample size
+ANSWER: B
+STANDARD: BS-HYP
+
+4. Which test compares the means of three or more independent groups?
+A. Paired t-test
+B. Chi-square test
+C. One-way ANOVA
+D. Pearson correlation
+ANSWER: C
+STANDARD: BS-HYP
+
+5. A Type I error is:
+A. Rejecting a true null hypothesis
+B. Failing to reject a false null hypothesis
+C. Using the wrong test
+D. A rounding error
+ANSWER: A
+STANDARD: BS-HYP
+
+6. In a normal distribution, about what percent of values lie within ±1 SD of the mean?
+A. 50%
+B. 68%
+C. 95%
+D. 99.7%
+ANSWER: B
+STANDARD: BS-DIST
+
+7. Which variables are categorical? (select all)
+*A. Blood type
+B. Body weight (kg)
+*C. Sex
+D. Systolic blood pressure
+POINTS: 2
+STANDARD: BS-DATA
+
+8. A correlation coefficient of r = -0.9 indicates:
+A. Weak negative relationship
+B. Strong negative relationship
+C. No relationship
+D. Strong positive relationship
+ANSWER: B
+STANDARD: BS-CORR
+
+9. The median is the 50th percentile.
+A. True
+B. False
+ANSWER: A
+STANDARD: BS-DESC
+
+10. A 95% confidence interval gets narrower when the sample size:
+A. Decreases
+B. Increases
+C. Stays the same
+D. Is odd
+ANSWER: B
+STANDARD: BS-INF

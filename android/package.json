@@ -1,0 +1,20 @@
+{
+  "name": "iskor-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Iskor for Android (Capacitor)",
+  "author": "Joselito Christian Paulus Villanueva",
+  "scripts": {
+    "build:app": "cd .. && python build.py",
+    "sync": "npx cap sync android",
+    "open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/assets": "^3.0.5"
+  }
+}

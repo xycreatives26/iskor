@@ -1,0 +1,27 @@
+<!doctype html><html><body>
+<script src="../src/core.js"></script><script src="../src/layout.js"></script><script src="../src/scan.js"></script>
+<script>
+window.makeSheet = async (params, fill, sid, pxmm) => {
+  const key = registerForm('A1','v1', params);
+  const L = layoutForKey(key);
+  const svg = formSVG(L, key, {title:'Biostatistics Lesson 2 Quiz', fill, sid: null, fillColor:'#5a5a5a'});
+  // draw id digits as filled like pencil: pass via fill on id? emulate by second svg overlay
+  const img = new Image(); img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+  await img.decode();
+  const vb = svg.match(/viewBox="([^"]+)"/)[1].split(' ').map(Number);
+  const c = document.createElement('canvas'); c.width = Math.round(vb[2]*pxmm); c.height = Math.round(vb[3]*pxmm);
+  const x = c.getContext('2d'); x.drawImage(img, 0, 0, c.width, c.height);
+  // pencil ID marks
+  x.fillStyle='#555';
+  String(sid).split('').forEach((d,i)=>{ const b=L.id[i][+d]; x.beginPath(); x.arc((b.x-vb[0])*pxmm,(b.y-vb[1])*pxmm,1.9*pxmm,0,7); x.fill(); });
+  return {key, png: c.toDataURL('image/png')};
+};
+window.scanPNG = async (dataUrl) => {
+  const img = new Image(); img.src = dataUrl; await img.decode();
+  const c = document.createElement('canvas'); c.width = img.width; c.height = img.height;
+  const x = c.getContext('2d'); x.drawImage(img,0,0);
+  const t0 = performance.now();
+  const r = Scan.scanImageData(x.getImageData(0,0,c.width,c.height), layoutForKey);
+  return {ms: performance.now()-t0, marks: r.marks.length, forms: r.forms.map(f=>({key:f.key, id:f.id, answers:f.answers, flags:f.flags.length}))};
+};
+</script></body></html>

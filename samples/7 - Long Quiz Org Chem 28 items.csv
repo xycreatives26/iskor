@@ -1,0 +1,29 @@
+Question,A,B,C,D,E,Answer,Points,Standard
+What is the IUPAC name of CH3CH2CH2CH2CH3?,Butane,Pentane,Hexane,2-methylbutane,,B,1,OC-NOM
+What is the IUPAC name of CH3CH(CH3)CH2CH2CH3?,2-methylpentane,4-methylpentane,Hexane,3-methylpentane,,A,1,OC-NOM
+What is the IUPAC name of CH3CH2CH(CH3)CH2CH3?,2-ethylbutane,3-methylpentane,2-methylpentane,Hexane,,B,1,OC-NOM
+What is the IUPAC name of (CH3)3CCH2CH2CH3?,"2,2-dimethylpentane","4,4-dimethylpentane",Heptane,2-tert-butylpropane,,A,1,OC-NOM
+"How many carbons are in the parent chain of 4-ethyl-2,3-dimethyloctane?",6,7,8,10,12,C,1,OC-NOM
+Which is the correct name for a five-carbon ring with no double bonds?,Pentane,Cyclopentane,Cyclopentene,Pentene,,B,1,OC-NOM
+"When numbering a branched alkane chain, which rule is applied first?",Give the substituents the lowest possible numbers,List substituents in order of size,Number from the end nearest the longest branch,Number so that the parent chain is as short as possible,,A,1,OC-NOM
+The general formula of an acyclic alkane is:,CnH2n,CnH2n+2,CnH2n-2,CnHn,,B,1,OC-NOM
+Which functional group is present in propanone?,Hydroxyl,Carbonyl (ketone),Carboxyl,Ester,Amide,B,1,OC-FG
+Which functional group is present in ethanal?,Aldehyde,Ketone,Ether,Alcohol,,A,1,OC-FG
+Which compound is a carboxylic acid?,CH3COOH,CH3COCH3,CH3OCH3,CH3CH2NH2,,A,1,OC-FG
+Which compound is an ester?,CH3COOCH2CH3,CH3CH2OCH2CH3,CH3CH2COOH,CH3CONH2,,A,1,OC-FG
+Which of these contain a carbonyl group? (select all that apply),Propanal,Ethanol,Propanone,Ethanoic acid,Diethyl ether,A;C;D,2,OC-FG
+Which of these are alcohols? (select all that apply),Methanol,Phenol,2-propanol,Dimethyl ether,,A;C,2,OC-FG
+Which statement best describes the difference between an aldehyde and a ketone?,"In an aldehyde the carbonyl carbon is bonded to at least one hydrogen, while in a ketone it is bonded to two carbon groups.","An aldehyde contains a C=O bond, but a ketone contains a C–O single bond.",A ketone always has a higher molar mass than any aldehyde.,"An aldehyde has an –OH group on the carbonyl carbon, while a ketone does not.",,A,2,OC-FG
+Phenol differs from cyclohexanol because:,"Its –OH group is bonded directly to an aromatic ring, which makes it more acidic than a typical alcohol.",It has no hydroxyl group at all.,Its ring contains only single bonds.,It is a carboxylic acid with a six-carbon ring.,,A,1,OC-FG
+What is the formal charge on nitrogen in NH4+?,-1,0,+1,+2,,C,1,OC-CHG
+What is the formal charge on oxygen in H3O+?,-1,0,+1,+2,,C,1,OC-CHG
+A carbon atom with three bonds and one lone pair has a formal charge of:,-1,0,+1,+2,,A,1,OC-CHG
+Formal charge is calculated as:,Valence electrons − (nonbonding electrons + ½ bonding electrons),Valence electrons + bonding electrons,Number of bonds − number of lone pairs,Protons − electrons in the whole molecule,,A,1,OC-CHG
+The hybridization of each carbon in ethene is:,sp,sp2,sp3,Unhybridized,,B,1,OC-BOND
+A triple bond consists of:,Three sigma bonds,One sigma bond and two pi bonds,Two sigma bonds and one pi bond,Three pi bonds,,B,1,OC-BOND
+Which alkane has the highest boiling point?,Methane,Propane,Pentane,Heptane,,D,1,OC-PROP
+Branched alkanes usually have lower boiling points than their straight-chain isomers because:,Branching reduces the surface area available for London dispersion forces between molecules.,Branched alkanes can form hydrogen bonds with each other.,Branching increases the molar mass of the molecule.,Straight-chain alkanes are ionic compounds.,,A,2,OC-PROP
+Why is ethanol much more soluble in water than ethane?,Ethanol can form hydrogen bonds with water through its –OH group.,Ethanol has a lower molar mass than ethane.,Ethane reacts with water to form an insoluble product.,Ethanol is an ionic compound.,,A,1,OC-PROP
+How many structural isomers does C5H12 have?,2,3,4,5,,B,1,OC-ISO
+Alkanes contain only carbon–carbon single bonds.,True,False,,,,A,1,OC-NOM
+Benzene is an aliphatic compound.,True,False,,,,B,1,OC-FG

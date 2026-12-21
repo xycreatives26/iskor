@@ -1,0 +1,11 @@
+ISKOR - PRINT, SCAN, GRADE
+
+Thank you for installing Iskor.
+
+Iskor works completely offline. Your classes, students, quizzes and scores are stored only on this computer. Nothing is sent over the internet.
+
+Please make regular backups from Iskor > Settings > Backup & Data. Uninstalling Iskor does not delete your saved data.
+
+Iskor uses your webcam only while you are on the Scan screen, to read answer sheets.
+
+By clicking "I Agree" you confirm that you will use Iskor for grading and assessment, and that you are responsible for checking scanned results before recording grades.

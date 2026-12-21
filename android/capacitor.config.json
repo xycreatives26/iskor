@@ -1,0 +1,7 @@
+{
+  "appId": "app.iskor.mobile",
+  "appName": "Iskor",
+  "webDir": "www",
+  "android": { "allowMixedContent": false, "captureInput": true },
+  "server": { "androidScheme": "https" }
+}
